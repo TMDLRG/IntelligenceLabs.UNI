@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+/* Indra's Weave design tokens -- dark workbench edition.
+   Matches the SolutionWright Universal palette.
+   No em dashes or en dashes anywhere in copy. */
+@theme {
+  --font-display: var(--font-fraunces), Georgia, serif;
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-mono: ui-monospace, "IBM Plex Mono", monospace;
+}
+
+:root {
+  --sw-bg: #182632;
+  --sw-surface: #2c384d;
+  --sw-surface-2: #1e2f3e;
+  --sw-text: #eee9df;
+  --sw-muted: #c9c1b1;
+  --sw-line: rgba(255, 255, 255, 0.10);
+  --sw-uni: #e2a33c;
+  --sw-uni-ink: #c98a2e;
+  --sw-signature: #a480de;
+  --sw-sage: #7fa98c;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--sw-bg);
+  color: var(--sw-text);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.65;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  line-height: 1.08;
+  font-weight: 700;
+}
+
+::selection {
+  background: var(--sw-signature);
+  color: #f4e3c2;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
